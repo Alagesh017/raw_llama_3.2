@@ -1,0 +1,10 @@
+# Local model files (large binaries)
+*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+venv/
