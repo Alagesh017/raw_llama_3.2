@@ -8,10 +8,10 @@ app = Flask(__name__)
 
 MODEL_PATH = os.path.join(
     os.path.dirname(__file__),
-    "llama3.2-3b.gguf"
+    "qwen2.5-0.5b.gguf"
 )
 
-print("Loading Llama 3.2 3B model...")
+print("Loading Qwen2.5 0.5B model...")
 
 llm = Llama(
     model_path=MODEL_PATH,
@@ -27,7 +27,7 @@ INDEX_HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Llama 3.2 3B - Local Chat</title>
+<title>Qwen2.5 0.5B - Local Chat</title>
 <style>
   * { box-sizing: border-box; }
   body {
@@ -110,7 +110,7 @@ INDEX_HTML = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-  <h1>Llama 3.2 3B</h1>
+  <h1>Qwen2.5 0.5B</h1>
   <div class="sub">Local GGUF model - streaming token by token</div>
 
   <div class="card">
